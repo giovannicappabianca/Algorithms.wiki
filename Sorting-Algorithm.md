@@ -5,7 +5,7 @@ So, selectable algorithms and a centralised component which manage their instant
 ## Strategy Pattern
 Interchangeably behaviour
 ## Factory pattern
-no dependency to concrete implementation of algorithms, respecting open closed principles (the letter 'O' of SOLID principles)
+No dependency to concrete implementation of algorithms, respecting open closed principles (the letter 'O' of SOLID principles)
 
-Here it is a computational diagram of what has been figuired out.
+Here it is a computational diagram of what has been figured out.
 ![](https://github.com/giovannicappabianca/Algorithms/blob/master/docs/SortingAlgorithmModel.PNG)
