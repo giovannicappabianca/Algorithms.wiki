@@ -8,4 +8,4 @@ Interchangeably behaviour
 no dependency to concrete implementation of algorithms, respecting open closed principles (the letter 'O' of SOLID principles)
 
 Here it is a computational diagram of what has been figuired out.
-![SortingAlgorithm Data Model](docs/SortingAlgorithmModel.PNG)
+[[docs/SortingAlgorithmModel.PNG]]
